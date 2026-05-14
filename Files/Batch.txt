@@ -1,0 +1,1 @@
+{"Name":"batch 3","ResumptionDate":"2026-01-30T00:00:00","Id":3,"CreatedBy":"admin@gmail.com","TimeCreated":"2025-12-03T22:24:19.2330018Z","IsDeleted":false}

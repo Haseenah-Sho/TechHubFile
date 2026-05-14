@@ -1,0 +1,3 @@
+{"Email":"oju@gmail.com","Password":"1357","Role":"app_Instructor","Id":4,"CreatedBy":"oju@gmail.com","TimeCreated":"2025-12-03T22:28:15.4989632Z","IsDeleted":false}
+{"Email":"olu@gmail.com","Password":"3456","Role":"app_Student","Id":5,"CreatedBy":"olu@gmail.com","TimeCreated":"2025-12-03T22:36:32.4922468Z","IsDeleted":false}
+{"Email":"wale@gmail.com","Password":"wale","Role":"app_Student","Id":6,"CreatedBy":"wale@gmail.com","TimeCreated":"2025-12-03T22:40:37.6499391Z","IsDeleted":false}

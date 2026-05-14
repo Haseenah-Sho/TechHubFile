@@ -1,0 +1,1 @@
+{"Name":"wale","Email":"wale@gmail.com","PhoneNo":"09187678987","Address":"abk","BatchId":3,"Id":3,"CreatedBy":"wale@gmail.com","TimeCreated":"2025-12-03T22:40:37.6499515Z","IsDeleted":false}

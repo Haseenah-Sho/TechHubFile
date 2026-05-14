@@ -1,0 +1,2 @@
+{"StudentId":2,"AssignmentId":1,"Solution":"is also known as a container","Id":1,"CreatedBy":"olu@gmail.com","TimeCreated":"2025-12-03T22:37:50.7283813Z","IsDeleted":false}
+{"StudentId":3,"AssignmentId":1,"Solution":"data type","Id":2,"CreatedBy":"wale@gmail.com","TimeCreated":"2025-12-03T22:41:18.092944Z","IsDeleted":false}

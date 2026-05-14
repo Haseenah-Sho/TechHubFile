@@ -1,0 +1,1 @@
+{"InstructorId":2,"BatchId":3,"Question":"what is a variable?","SubmissionDate":"2025-12-10T00:00:00","Id":1,"CreatedBy":"oju@gmail.com","TimeCreated":"2025-12-03T22:35:19.5586249Z","IsDeleted":false}

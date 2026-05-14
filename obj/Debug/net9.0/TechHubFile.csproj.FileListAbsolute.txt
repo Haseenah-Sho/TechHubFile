@@ -1,0 +1,17 @@
+C:\Users\user\OneDrive\Desktop\TechHubFile\bin\Debug\net9.0\TechHubFile.exe
+C:\Users\user\OneDrive\Desktop\TechHubFile\bin\Debug\net9.0\TechHubFile.deps.json
+C:\Users\user\OneDrive\Desktop\TechHubFile\bin\Debug\net9.0\TechHubFile.runtimeconfig.json
+C:\Users\user\OneDrive\Desktop\TechHubFile\bin\Debug\net9.0\TechHubFile.dll
+C:\Users\user\OneDrive\Desktop\TechHubFile\bin\Debug\net9.0\TechHubFile.pdb
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubFile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubFile.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubFile.AssemblyInfo.cs
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubFile.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubFile.dll
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\refint\TechHubFile.dll
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubFile.pdb
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubFile.genruntimeconfig.cache
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\ref\TechHubFile.dll
+C:\Users\user\OneDrive\Desktop\TechHubFile\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubFile.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\Desktop\TechHubFile\obj\Debug\net9.0\TechHubF.CAC63D14.Up2Date

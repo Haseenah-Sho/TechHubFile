@@ -1,0 +1,2 @@
+{"Name":"golang","Id":3,"CreatedBy":"admin@gmail.com","TimeCreated":"2025-12-03T22:23:33.2084675Z","IsDeleted":false}
+{"Name":"java","Id":4,"CreatedBy":"admin@gmail.com","TimeCreated":"2025-12-03T22:23:40.4393807Z","IsDeleted":false}
